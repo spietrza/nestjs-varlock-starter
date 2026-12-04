@@ -9,7 +9,7 @@ export class AppController {
   health(): { status: string; env: string } {
     return {
       status: 'ok',
-      env: this.configService.getOrThrow<string>('NODE_ENV'),
+      env: this.configService.getOrThrow<string>('APP_ENV'),
     };
   }
 }
