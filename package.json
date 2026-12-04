@@ -6,7 +6,7 @@
   "license": "MIT",
   "type": "module",
   "engines": {
-    "node": ">=22.0.0"
+    "node": "^22.22.3 || ^24.15.0 || >=26.0.0"
   },
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
@@ -16,18 +16,17 @@
     "start:varlock": "varlock run -- node dist/main.js"
   },
   "dependencies": {
-    "@nestjs/common": "^11.0.0",
-    "@nestjs/config": "^4.0.0",
-    "@nestjs/core": "^11.0.0",
-    "@nestjs/platform-express": "^11.0.0",
-    "reflect-metadata": "^0.2.0",
-    "varlock": "^0.6.3",
-    "@varlock/1password-plugin": "^0.3.0"
+    "@nestjs/common": "^12.6.3",
+    "@nestjs/config": "^12.1.1",
+    "@nestjs/core": "^12.6.3",
+    "@nestjs/platform-express": "^12.6.3",
+    "@varlock/1password-plugin": "^2.0.7",
+    "reflect-metadata": "^0.2.2",
+    "varlock": "^1.25.0"
   },
   "devDependencies": {
-    "@nestjs/cli": "^11.0.0",
-    "@types/node": "^22.0.0",
-    "typescript": "^5.5.0",
-    "ts-node": "^10.9.2"
+    "@nestjs/cli": "^12.0.15",
+    "@types/node": "^24.19.4",
+    "typescript": "^6.0.3"
   }
 }
